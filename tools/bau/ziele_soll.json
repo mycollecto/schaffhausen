@@ -1,0 +1,594 @@
+{
+"Munot": {
+"x": 675,
+"z": -109,
+"quelle": "OpenStreetMap",
+"zugang": "Hügel, oben nur Fusswege; Munotstrasse ist die nächste Strasse"
+},
+"Känzeli Steig": {
+"x": 6,
+"z": -593,
+"quelle": "OpenStreetMap"
+},
+"Rheinfall-Blick": {
+"x": -1555,
+"z": 1870,
+"quelle": "OpenStreetMap",
+"zugang": "Aussichtspunkt am Schweizerhofweg (Fussweg)"
+},
+"Känzeli Schloss Laufen": {
+"x": -1193,
+"z": 2081,
+"quelle": "OpenStreetMap",
+"zugang": "Fussweg im Schlossareal, Vorfahrt am Schloss Laufen"
+},
+"Haberhaus": {
+"x": 91,
+"z": 72,
+"quelle": "OpenStreetMap"
+},
+"Mohrenbrunnen": {
+"x": 190,
+"z": -134,
+"quelle": "OpenStreetMap"
+},
+"Landsknechtbrunnen": {
+"x": 191,
+"z": -66,
+"quelle": "OpenStreetMap"
+},
+"IWC-Uhren-Museum": {
+"x": 454,
+"z": 173,
+"quelle": "OpenStreetMap"
+},
+"Museum Stemmler": {
+"x": 278,
+"z": -77,
+"quelle": "OpenStreetMap"
+},
+"Museum im Zeughaus": {
+"x": -458,
+"z": -603,
+"quelle": "OpenStreetMap"
+},
+"Smilestones": {
+"x": -1233,
+"z": 1523,
+"quelle": "OpenStreetMap"
+},
+"Rhyality": {
+"x": -942,
+"z": 1989,
+"quelle": "OpenStreetMap",
+"zugang": "nächste öffentliche Strasse nach swissTLM3D 44 m"
+},
+"Forstmuseum": {
+"x": -2526,
+"z": 1755,
+"quelle": "OpenStreetMap"
+},
+"Kammgarn": {
+"x": 404,
+"z": 172,
+"quelle": "OpenStreetMap",
+"tol": 60
+},
+"Rheinfall": {
+"x": -1440,
+"z": 1986,
+"quelle": "OpenStreetMap",
+"tol": 70
+},
+"BBC Arena": {
+"x": 1152,
+"z": -2727,
+"quelle": "OpenStreetMap"
+},
+"Schifflände": {
+"x": 730,
+"z": 44,
+"quelle": "OpenStreetMap"
+},
+"Bahnhof": {
+"x": 111,
+"z": -169,
+"quelle": "OpenStreetMap"
+},
+"Fronwagplatz": {
+"x": 205,
+"z": -126,
+"quelle": "OpenStreetMap",
+"tol": 90
+},
+"Güterhof": {
+"x": 779,
+"z": 41,
+"quelle": "OpenStreetMap"
+},
+"Rhybadi": {
+"x": 589,
+"z": 161,
+"quelle": "OpenStreetMap"
+},
+"Rhyfall Tower": {
+"x": -1330,
+"z": 1514,
+"quelle": "swissTLM3D",
+"zugang": "nächste durchgehende Strasse nach swissTLM3D, davor nur Platz und Fussweg"
+},
+"Schwabentor": {
+"x": 333,
+"z": -416,
+"quelle": "swissTLM3D"
+},
+"Obertorturm": {
+"x": 67,
+"z": -84,
+"quelle": "swissTLM3D"
+},
+"Fronwagturm": {
+"x": 182,
+"z": -43,
+"quelle": "swissTLM3D"
+},
+"Säckelamtshüsli": {
+"x": -767,
+"z": -1529,
+"quelle": "swissTLM3D",
+"zugang": "nur über Fussweg; nächste Strassen Hurbigweg und Breitenaustrasse"
+},
+"Herrenacker": {
+"x": 164,
+"z": 45,
+"quelle": "swissTLM3D"
+},
+"Mosergarten": {
+"x": 513,
+"z": 105,
+"quelle": "swissTLM3D"
+},
+"Kirche St. Johann": {
+"x": 379,
+"z": -60,
+"quelle": "swissTLM3D"
+},
+"Kloster Allerheiligen": {
+"x": 405,
+"z": 101,
+"quelle": "swissTLM3D",
+"tol": 60
+},
+"Steigkirche": {
+"x": -268,
+"z": -578,
+"quelle": "swissTLM3D"
+},
+"Kirche St. Maria": {
+"x": -204,
+"z": 62,
+"quelle": "swissTLM3D"
+},
+"Klostergut Paradies": {
+"x": 3312,
+"z": 1139,
+"quelle": "swissTLM3D"
+},
+"Bergkirche St. Moritz": {
+"x": -12755,
+"z": -535,
+"quelle": "swissTLM3D",
+"zugang": "Bergstrasse ist die nächste Strasse, danach Kirchweg"
+},
+"Museum zu Allerheiligen": {
+"x": 362,
+"z": 121,
+"quelle": "swissTLM3D"
+},
+"IWC Manufakturzentrum": {
+"x": -799,
+"z": -4136,
+"quelle": "swissTLM3D"
+},
+"Schloss Laufen": {
+"x": -1161,
+"z": 2183,
+"quelle": "swissTLM3D",
+"zugang": "Schlosshof autofrei, Vorfahrt südlich davon"
+},
+"Schloss Charlottenfels": {
+"x": -719,
+"z": 675,
+"quelle": "swissTLM3D"
+},
+"Lindli Rheinuferpark": {
+"x": 1826,
+"z": 619,
+"quelle": "swissTLM3D",
+"tol": 70
+},
+"Sternwarte": {
+"x": -1602,
+"z": -1047,
+"quelle": "swissTLM3D"
+},
+"Engeweiher": {
+"x": -1775,
+"z": -660,
+"quelle": "swissTLM3D",
+"zugang": "Mitte des Weihers, Weiherweg am Ostufer"
+},
+"KSS Freizeitpark": {
+"x": -724,
+"z": -917,
+"quelle": "swissTLM3D",
+"zugang": "Mitte des Bads; Anfahrt über den öffentlichen Parkplatz auf der Ostseite"
+},
+"IWC Arena": {
+"x": -665,
+"z": -1024,
+"quelle": "swissTLM3D"
+},
+"Waldfriedhof": {
+"x": 1709,
+"z": -1379,
+"quelle": "swissTLM3D",
+"zugang": "Mitte des Friedhofs, innen Fahrverbot; Anfahrt über den Parkplatz Rheinhardstrasse"
+},
+"Bergkirche St. Michael Büsingen": {
+"x": 5480,
+"z": -350,
+"quelle": "swissTLM3D",
+"zugang": "letzte Strecke Fussweg, Parkplatz daneben"
+},
+"Kloster St. Katharinental": {
+"x": 7933,
+"z": 409,
+"quelle": "swissTLM3D"
+},
+"Holzbrücke Diessenhofen": {
+"x": 9017,
+"z": 433,
+"quelle": "swissTLM3D",
+"tol": 60
+},
+"Siegelturm": {
+"x": 9090,
+"z": 608,
+"quelle": "swissTLM3D"
+},
+"Unterhof Diessenhofen": {
+"x": 8830,
+"z": 580,
+"quelle": "swissTLM3D"
+},
+"Hemishofer Eisenbahnbrücke": {
+"x": 15212,
+"z": 2474,
+"quelle": "swissTLM3D",
+"tol": 60
+},
+"Rathausplatz Stein am Rhein": {
+"x": 17219,
+"z": 3776,
+"quelle": "swissTLM3D"
+},
+"Untertor": {
+"x": 17098,
+"z": 3625,
+"quelle": "swissTLM3D"
+},
+"Obertor": {
+"x": 17251,
+"z": 3637,
+"quelle": "swissTLM3D"
+},
+"Kloster St. Georgen": {
+"x": 17293,
+"z": 3871,
+"quelle": "swissTLM3D"
+},
+"Schifflände Stein am Rhein": {
+"x": 17079,
+"z": 3750,
+"quelle": "swissTLM3D"
+},
+"Kirche Burg": {
+"x": 17176,
+"z": 4097,
+"quelle": "swissTLM3D"
+},
+"Insel Werd": {
+"x": 17809,
+"z": 4245,
+"quelle": "swissTLM3D",
+"zugang": "Insel, nur über den Steg zu Fuss"
+},
+"Burg Hohenklingen": {
+"x": 17131,
+"z": 2963,
+"quelle": "swissTLM3D"
+},
+"Beringer Randenturm": {
+"x": -3760,
+"z": -957,
+"quelle": "swissTLM3D"
+},
+"Siblinger Randenturm": {
+"x": -7309,
+"z": -2678,
+"quelle": "swissTLM3D",
+"zugang": "Wald"
+},
+"Schleitheimer Randenturm": {
+"x": -7001,
+"z": -6058,
+"quelle": "swissTLM3D",
+"zugang": "Wald; nächster Zugang"
+},
+"Hagenturm": {
+"x": -4877,
+"z": -8608,
+"quelle": "swissTLM3D"
+},
+"Feuerthaler Brücke": {
+"x": 683,
+"z": 103,
+"quelle": "swissTLM3D"
+},
+"Flurlinger Brücke": {
+"x": -301,
+"z": 411,
+"quelle": "swissTLM3D"
+},
+"IWC": {
+"x": 497,
+"z": 193,
+"quelle": "swissTLM3D"
+},
+"Neuhausen": {
+"x": -937,
+"z": 1492,
+"quelle": "swissTLM3D",
+"tol": 90
+},
+"Breite": {
+"x": -585,
+"z": -804,
+"quelle": "swissTLM3D",
+"tol": 120
+},
+"Buchthalen": {
+"x": 1760,
+"z": -18,
+"quelle": "swissTLM3D",
+"tol": 60
+},
+"Hochstrasse": {
+"x": 561,
+"z": -1533,
+"quelle": "swissTLM3D"
+},
+"Emmersberg": {
+"x": 905,
+"z": -309,
+"quelle": "swissTLM3D"
+},
+"Griesbach": {
+"x": -1870,
+"z": -1996,
+"quelle": "swissTLM3D",
+"tol": 130,
+"zugang": "Flurname, freies Feld"
+},
+"Birch": {
+"x": -67,
+"z": -2155,
+"quelle": "swissTLM3D"
+},
+"Gräfler": {
+"x": 1346,
+"z": -2551,
+"quelle": "swissTLM3D"
+},
+"Hemmental": {
+"x": -3571,
+"z": -4113,
+"quelle": "swissTLM3D"
+},
+"Löhningen": {
+"x": -5925,
+"z": -560,
+"quelle": "swissTLM3D"
+},
+"Siblingen": {
+"x": -8251,
+"z": -2030,
+"quelle": "swissTLM3D"
+},
+"Guntmadingen": {
+"x": -5509,
+"z": 1137,
+"quelle": "swissTLM3D"
+},
+"Hallau": {
+"x": -12904,
+"z": 267,
+"quelle": "swissTLM3D"
+},
+"Oberhallau": {
+"x": -11528,
+"z": -930,
+"quelle": "swissTLM3D"
+},
+"Neunkirch": {
+"x": -9903,
+"z": 954,
+"quelle": "swissTLM3D"
+},
+"Gächlingen": {
+"x": -9858,
+"z": -700,
+"quelle": "swissTLM3D"
+},
+"Stetten": {
+"x": 2187,
+"z": -4767,
+"quelle": "swissTLM3D",
+"tol": 70
+},
+"Diessenhofen": {
+"x": 8836,
+"z": 933,
+"quelle": "swissTLM3D",
+"tol": 140
+},
+"Stein am Rhein": {
+"x": 17232,
+"z": 3785,
+"quelle": "swissTLM3D",
+"tol": 100
+},
+"Büsingen": {
+"x": 4417,
+"z": -98,
+"quelle": "swissTLM3D"
+},
+"Hemishofen": {
+"x": 15129,
+"z": 1862,
+"quelle": "swissTLM3D"
+},
+"Schlattingen": {
+"x": 10537,
+"z": 3257,
+"quelle": "swissTLM3D"
+},
+"Etzwilen": {
+"x": 14142,
+"z": 3759,
+"quelle": "swissTLM3D"
+},
+"Wagenhausen": {
+"x": 16223,
+"z": 3727,
+"quelle": "swissTLM3D"
+},
+"Rheinklingen": {
+"x": 13413,
+"z": 2268,
+"quelle": "swissTLM3D"
+},
+"Feuerthalen": {
+"x": 956,
+"z": 286,
+"quelle": "swissTLM3D",
+"tol": 60
+},
+"Beringen": {
+"x": -4339,
+"z": -187,
+"quelle": "swissTLM3D"
+},
+"Merishausen": {
+"x": -1744,
+"z": -7231,
+"quelle": "swissTLM3D"
+},
+"Beggingen": {
+"x": -7327,
+"z": -7793,
+"quelle": "swissTLM3D"
+},
+"Dörflingen": {
+"x": 6919,
+"z": -1182,
+"quelle": "swissTLM3D"
+},
+"Willisdorf": {
+"x": 7787,
+"z": 1378,
+"quelle": "swissTLM3D"
+},
+"Flurlingen": {
+"x": -205,
+"z": 1321,
+"quelle": "swissTLM3D"
+},
+"Uhwiesen": {
+"x": 216,
+"z": 2830,
+"quelle": "swissTLM3D"
+},
+"Dachsen": {
+"x": -1254,
+"z": 3178,
+"quelle": "swissTLM3D"
+},
+"Herblingen": {
+"x": 2339,
+"z": -3255,
+"quelle": "swissTLM3D"
+},
+"Niklausen": {
+"x": 1843,
+"z": -1200,
+"quelle": "swisstopo Quartier"
+},
+"Hauental": {
+"x": -1101,
+"z": -2657,
+"quelle": "swisstopo Quartier"
+},
+"Mühlental": {
+"x": -20,
+"z": -1434,
+"quelle": "Achse der Mühlentalstrasse"
+},
+"Haus zum Ritter": {
+"x": 300,
+"z": -33,
+"quelle": "swisstopo Adresse"
+},
+"Haus zum Goldenen Ochsen": {
+"x": 226,
+"z": -226,
+"quelle": "swisstopo Adresse"
+},
+"Rathaus": {
+"x": 254,
+"z": -36,
+"quelle": "swisstopo Adresse"
+},
+"Stadttheater": {
+"x": 194,
+"z": 28,
+"quelle": "swisstopo Adresse"
+},
+"Altes Zeughaus": {
+"x": 274,
+"z": 78,
+"quelle": "swisstopo Adresse"
+},
+"Stadtbibliothek": {
+"x": 469,
+"z": 68,
+"quelle": "swisstopo Adresse"
+},
+"Gerberstube": {
+"x": 568,
+"z": -9,
+"quelle": "swisstopo Adresse"
+},
+"Villa Sommerlust": {
+"x": 1228,
+"z": 142,
+"quelle": "swisstopo Adresse"
+},
+"Schlössli Wörth": {
+"x": -1398,
+"z": 2031,
+"quelle": "swisstopo Adresse",
+"zugang": "Rheinfallquai mit Fahrverbot; Rheinfallstrasse ist die nächste offene Strasse"
+}
+}

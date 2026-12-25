@@ -1,0 +1,16 @@
+// Parkierte Autos auf den echten Parkplatzflächen aus swissTLM3D (tools/prep_parkplatz.py). Gezeichnet werden nur die nächsten, als Instanzen.
+import * as THREE from 'three/webgpu';
+import { flotte } from './wagen.js';
+export function bauePark({ groundAt, hAt, fertig, phone }) {
+  const NAMEN = ['sedan', 'suv', 'minivan'], FARBE = [[0xd9d9d6, 0x23262b, 0x7b838a], [0x25282d, 0xb9bcbe, 0x8f1d1d], [0x2a4a74, 0xe9e8e3, 0x4b5057]], WEIT = phone ? 110 : 190, CAP = phone ? 16 : 42, gitter = new Map(); let art = null, lx = 1e9, lz = 1e9, nah = [], warte = 0;
+  fetch('data/parkplatz.json').then(r => r.json()).then(L => { L.forEach(([x, z, a], i) => { const p = [x / 10, z / 10, a / 100, (i * 7919) % 9], k = Math.floor(p[0] / 100) + '_' + Math.floor(p[1] / 100); (gitter.get(k) || gitter.set(k, []).get(k)).push(p); }); }).catch(() => { });
+  const ZAHL = CAP * 2, baue = () => { art = NAMEN.map(n => flotte(n, ZAHL)); };
+  const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), I = new THREE.Vector3(1, 1, 1);
+  return { get nah() { return nah; }, tick(dt, x, z) { if ((warte -= dt) > 0 || !gitter.size) return; warte = .3; if (Math.hypot(x - lx, z - lz) < 14) return; lx = x; lz = z; const L = [], r = Math.ceil(WEIT / 100), cx = Math.floor(x / 100), cz = Math.floor(z / 100); for (let i = -r; i <= r; i++) for (let j = -r; j <= r; j++) for (const p of gitter.get((cx + i) + '_' + (cz + j)) || []) { const d = Math.hypot(p[0] - x, p[1] - z); if (d < WEIT) L.push([d, p]); }
+      if (!L.length && !art) return; if (!art) baue(); L.sort((a, b) => a[0] - b[0]); nah = []; for (const m of art) m.count = 0;
+      for (const [d, p] of L) { const a = art[p[3] / 3 | 0]; if (a.count >= ZAHL) continue; const h = hAt(p[0], p[1]); if (!fertig(p[0], p[1])) { lx = 1e9; continue; } const s = Math.sin(p[2]), c = Math.cos(p[2]), y = (u, v) => groundAt(p[0] + s * u + c * v, p[1] + c * u - s * v, h + .6), y0 = y(0, 0), pi = -Math.atan2(y(1.3, 0) - y(-1.3, 0), 2.6), ro = Math.atan2(y(0, .7) - y(0, -.7), 1.4); if (Math.abs(pi) > .2 || Math.abs(ro) > .2) continue; M4.compose(P.set(p[0], y0 + .02, p[1]), Q.setFromEuler(E.set(pi, p[2], ro, 'YXZ')), I); a.lack(a.count, FARBE[p[3] / 3 | 0][p[3] % 3]); a.setMatrixAt(a.count++, M4); if (d < 60) nah.push([p[0], p[1], s, c, y0]); }
+      for (const m of art) { m.instanceMatrix.needsUpdate = true; m.visible = m.count > 0; } },
+    kamera(x, y, z) { for (const [a, b, , , h] of nah) if (Math.hypot(a - x, b - z) < 4.6 && h + 2.7 > y && h < y + 1) y = h + 2.7; return y; },
+    // Zusammenstoss: Abstand zur Längsachse des parkierten Autos
+    stoss(C, s2, c2) { for (const [x, z, s, c, y] of nah) { const dx = C.x - x, dz = C.z - z; if (Math.abs(y - C.y) > 2 || dx * dx + dz * dz > 30) continue; for (const o of [1.3, -1.3]) { const X = C.x + s2 * o, Z = C.z + c2 * o, u = Math.max(-1.35, Math.min(1.35, (X - x) * s + (Z - z) * c)), ax = X - x - s * u, az = Z - z - c * u, d = Math.hypot(ax, az); if (d < 1.85 && d > .01) { const n = (C.vx * ax + C.vz * az) / d; C.x += ax / d * (1.85 - d); C.z += az / d * (1.85 - d); if (n < 0) { C.vx -= ax / d * n * 1.2; C.vz -= az / d * n * 1.2; C.vx *= .92; C.vz *= .92; } } } } } };
+}

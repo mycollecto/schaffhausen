@@ -1,0 +1,40 @@
+ 0 118.3 Absturz                  [-294.6, 480.4] y 9.74 yaw -3.07 (ohne Namen) (Breite 6) -1.55 m auf 1.0 m, Gelände · 1x · Rheinuferstrasse
+ 1  88.5 Höhensprung              [-651.6, 440.3] y 17.28 yaw 2.62 (ohne Namen) (Breite 6) +2.51 m auf 1.0 m, Brückenplatte · 4x · Flurlingen
+ 2  85.7 Quersprung               [-647.3, 432.7] y 17.86 yaw 2.62 (ohne Namen) (Breite 6) Spur 6.38 m neben Strassenmitte in der Höhe · 19x · Flurlingen
+ 3  83.2 Absturz                  [-622.9, 537.1] y 9.69 yaw 0.17 Sonnenwegli (Breite 3.4) -3.67 m auf 0.9 m, Brückenplatte · 2x · Flurlingen
+ 4  82.9 Absturz                  [114, -377.1] y 20.3 yaw 1.87 (ohne Namen) (Breite 3.4) -3.47 m auf 0.9 m, Brückenplatte · 1x · Altstadt
+ 5  81.4 Steckt fest              [943.3, -240.2] y 67.04 yaw -1.36 Korallenstieg (Breite 3.4) steht seit 2 s, noch 78 m · 1x · Fahrt Munot
+ 6  79.5 Absturz                  [765.2, 178] y 12.27 yaw 2.03 (ohne Namen) (Breite 3.4) -1.93 m auf 1.0 m, Brückenplatte · 1x · Schifflände und Munot
+ 7  74.9 Höhensprung              [-664.1, 477.3] y 15.53 yaw 2.94 (ohne Namen) (Breite 6) -1.08 m auf 1.0 m, Brückenplatte · 3x · Flurlingen
+ 8  73.3 Höhensprung              [1099.6, 606.3] y 36.07 yaw 1.2 Bahnhofstrasse (Breite 6.5) -0.59 m auf 1.0 m, Gelände · 8x · Feuerthalen
+ 9  73.0 Höhensprung              [-596.7, 390.4] y 10.29 yaw 1.97 (ohne Namen) (Breite 6) +0.93 m auf 1.0 m, Brückenplatte · 2x · Flurlingen
+10  70.9 Höhensprung              [53.1, -50.7] y 29.84 yaw -0.03 Grabenstrasse (Breite 8) +0.58 m auf 1.0 m, Brückenplatte · 4x · Altstadt
+11  69.5 Höhensprung              [1120, 614.3] y 36.9 yaw 1.2 Bahnhofstrasse (Breite 6.5) -0.49 m auf 1.0 m, Gelände · 3x · Feuerthalen
+12  69.0 Höhensprung              [53.2, 90.7] y 23.91 yaw 0.02 Grabenstrasse (Breite 8) +0.50 m auf 0.9 m, Brückenplatte · 2x · Altstadt
+13  68.4 Höhensprung              [-338.8, 531.6] y 14.61 yaw -2.43 N4 (Breite 11) -0.43 m auf 1.0 m, Brückenplatte · 2x · Rheinuferstrasse
+14  68.0 Quersprung               [-601.8, 392.7] y 9.18 yaw 2.06 (ohne Namen) (Breite 6) Spur 1.20 m neben Strassenmitte in der Höhe · 9x · Flurlingen
+15  68.0 Höhensprung              [-686.4, 474.3] y 15.27 yaw 2.92 (ohne Namen) (Breite 6) +0.45 m auf 1.0 m, Gelände · 1x · Flurlingen
+16  67.3 Höhensprung              [49.5, -73.5] y 29.85 yaw -1.31 (ohne Namen) (Breite 8) +0.31 m auf 1.0 m, Brückenplatte · 2x · Altstadt
+17  67.2 Höhensprung              [-421.5, 296.1] y 13.73 yaw -0.12 N4 (Breite 11) +0.37 m auf 1.0 m, Brückenplatte · 1x · Rheinuferstrasse
+18  66.6 Höhensprung              [-682.9, 458.9] y 14.61 yaw 2.92 (ohne Namen) (Breite 6) +0.30 m auf 1.0 m, Gelände · 1x · Flurlingen
+19  65.4 Quersprung               [-664.3, 478.2] y 16.61 yaw 2.94 (ohne Namen) (Breite 6) Spur 1.05 m neben Strassenmitte in der Höhe · 7x · Flurlingen
+20  63.7 Quersprung               [-294.5, 481.3] y 11.29 yaw -3.07 (ohne Namen) (Breite 6) Spur 1.24 m neben Strassenmitte in der Höhe · 1x · Rheinuferstrasse
+21  62.6 Quersprung               [1097.8, 605.5] y 36.78 yaw 1.2 Bahnhofstrasse (Breite 6.5) Spur 1.05 m neben Strassenmitte in der Höhe · 2x · Feuerthalen
+22  61.3 Quersprung               [-656.9, 451.6] y 14.47 yaw 2.77 (ohne Namen) (Breite 6) Spur 0.85 m neben Strassenmitte in der Höhe · 3x · Flurlingen
+23  60.9 Quersprung               [1118.2, 613.6] y 37.78 yaw 1.2 Bahnhofstrasse (Breite 6.5) Spur 0.93 m neben Strassenmitte in der Höhe · 1x · Feuerthalen
+24  60.3 Quersprung               [1270.3, 625.5] y 28.31 yaw 1.33 (ohne Namen) (Breite 6.5) Spur 0.87 m neben Strassenmitte in der Höhe · 1x · Feuerthalen
+25  60.1 Quersprung               [-686.8, 476.3] y 14.53 yaw 2.92 (ohne Namen) (Breite 6) Spur 0.85 m neben Strassenmitte in der Höhe · 1x · Flurlingen
+26  60.0 Höhensprung              [-149.9, 909.3] y 35.43 yaw 0.3 Schiltlistrasse (Breite 4.6) -0.50 m auf 1.0 m, Gelände · 2x · Flurlingen
+27  59.7 Höhensprung              [762.5, 179.3] y 14.22 yaw 2.03 (ohne Namen) (Breite 3.4) +2.45 m auf 1.0 m, Brückenplatte · 10x · Schifflände und Munot
+28  58.9 Höhensprung              [828, -437.8] y 58.15 yaw 0.95 Alpenstrasse (Breite 4.6) +0.36 m auf 1.0 m, Gelände · 2x · Schifflände und Munot
+29  56.8 Höhensprung              [-621.9, 533.5] y 13.11 yaw -2.97 Sonnenwegli (Breite 3.4) +2.03 m auf 0.9 m, Brückenplatte · 9x · Flurlingen
+30  56.8 Wand auf Spur            [337.2, 102.8] y 13.9 yaw -0.09 Klosterstrasse (Breite 4.6) Hauskante 335.9,100.8,336.6,103.2 · 8x · Schifflände und Munot
+31  56.5 Höhensprung              [109.9, -377.6] y 23.77 yaw -1.27 (ohne Namen) (Breite 3.4) +2.41 m auf 0.9 m, Brückenplatte · 2x · Altstadt
+32  56.3 Wand auf Spur            [-741, 2041.4] y 19.32 yaw -2.56 (ohne Namen) (Breite 4.6) Hauskante -727.7,2032.7,-740.5,2041.1 · 6x · Neuhausen
+33  55.1 Quersprung               [755.6, 180.8] y 10.4 yaw -1.11 (ohne Namen) (Breite 3.4) Spur 3.77 m neben Strassenmitte in der Höhe · 17x · Schifflände und Munot
+34  52.4 Wand auf Spur            [127.2, -371.1] y 23.8 yaw -0.57 Spitalstrasse (Breite 4.6) Geländer/Bahn 121.4,-373.8,126.7,-371.8 · 2x · Altstadt
+35  49.9 Quersprung               [-623.5, 533.6] y 10.25 yaw 0.02 Sonnenwegli (Breite 3.4) Spur 2.96 m neben Strassenmitte in der Höhe · 3x · Flurlingen
+36  49.5 Quersprung               [113.1, -376.9] y 23.76 yaw 1.87 (ohne Namen) (Breite 3.4) Spur 3.45 m neben Strassenmitte in der Höhe · 2x · Altstadt
+37  49.4 Höhensprung              [-424.6, 1461.7] y 14.36 yaw 1.82 (ohne Namen) (Breite 3.4) -0.79 m auf 1.0 m, Gelände · 9x · Neuhausen
+38  49.3 Höhensprung              [1552, 201.6] y 45.92 yaw 0.91 Heerenweg (Breite 3.4) +0.96 m auf 1.0 m, Gelände · 6x · Feuerthalen
+39  46.2 Höhensprung              [1410.3, 614.8] y 30.11 yaw -2.95 (ohne Namen) (Breite 3.4) +0.52 m auf 1.0 m, Gelände · 5x · Feuerthalen
