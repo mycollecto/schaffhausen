@@ -20,6 +20,10 @@ Mindestens zwei unabhängige Quellen und zwei Blickrichtungen, sonst gilt das Te
 
 **Wiederholen (Auftraggeber: «AAA plus fotorealistisch ist der Schlüssel»):** Jeder wichtige Ort durchläuft mehrere Runden Bild gegen Foto, je Runde die drei grössten Abweichungen beheben, bis nichts Auffälliges bleibt. Oberflächen lieber rechnen als malen (Beispiel: Radspuren aus simuliertem Verkehr, `world.js` SPUR).
 
+**Fremder Blick (aus dem Prompt-Paket des Auftraggebers, 25.12.):** «Fertig» heisst erster Entwurf. Vor grösseren Veröffentlichungen beurteilt ein Agent, der nicht mitgebaut hat, die Bilder neben den Fotos wie ein pingeliger Grafiker und nennt die drei schlechtesten Stellen. Diese beheben, dann noch einmal neu beurteilen lassen, höchstens zwei Runden je Ort. Hilft Flicken zweimal nicht, das Teil neu bauen statt weiter flicken.
+
+**Spielen wie ein Mensch:** Neues nicht nur ansehen, sondern mit echten Tasten und Knöpfen durchspielen und dabei versuchen, es kaputtzumachen (Wand, Wasser, Knopf doppelt, während der Fahrt umschalten).
+
 **Prüfungen, alle grün und jede Zeile gelesen, sonst nicht veröffentlichen:**
 1. `python3 tools/bau/tor.py` Budgets und Konsolenfehler
 2. `python3 tools/bau/gefuehl.py` Fahren, Karte, Zusammenstösse
@@ -28,6 +32,8 @@ Mindestens zwei unabhängige Quellen und zwei Blickrichtungen, sonst gilt das Te
 5. `python3 tools/bau/vergleich.py` sechs feste Bilder gegen `tools/bau/soll` (gewollte Änderung: Bilder ansehen, dann `vergleich.py neu`)
 6. `python3 tools/bau/dauerlauf.py` Speicher über vier Runden (nach Änderungen am Laden)
 7. `python3 tools/bau/tunnel.py` Durchfahrt aller Tunnel (nach Änderungen an Auto, Kacheln, Brücken)
+
+8. `python3 tools/bau/roller.py` E-Trottinett (nach Änderungen an Fahren, Kamera, Zusammenstössen)
 
 Browsertests nacheinander mit `flock /tmp/browser.lock`. Nie einer Zusammenfassung glauben, nur Bild und Messung. Keine erfundenen Orte, nur freie Inhalte mit Quelle (`quellen.html`).
 

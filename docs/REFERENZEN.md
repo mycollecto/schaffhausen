@@ -55,3 +55,29 @@ Stand 23.12.2026. Code und Inhalte der Projekte werden nicht übernommen, nur di
 | Absheron 1:1 (Baku, absheron.pages.dev, Bericht tedroid.com/meqale/baki-simulyasiyasi-brauzerde) | Artikel gelesen, Spiel nicht gestartet (keine Grafikkarte) | **Übernommen:** kleine Aufträge mit eigenen Dateien; wenige Agenten gleichzeitig, weil alle auf denselben Prüfplatz warten (dort rund 1900 von 5459 Dollar durch Warten verloren); nach jedem Bau selbst hinschauen, Tests finden schwebende Häuser nicht; Neueres Foto gilt bei Widerspruch. **Prüfen:** Roboterfahrer über alle Knoten und Brücken mit Zählung der Hänger (`tools/bau/abfahren.py` ausbauen), Roboter-Fussgänger durch alle Eingänge und Treppen, Bewegungsdaten 100STYLE (CC BY 4.0) für Passanten. **Vergleich:** dort 253 MB und 1000 bis 1900 Zeichenaufrufe je Bild, bei uns 6 MB Start und unter 320 |
 | Treeline Downhill (lch-games.itch.io, französische Berge aus IGN-LiDAR) | Beschreibung gelesen | Läuft auch auf dem Handy, ein klares Erlebnis je Strecke, sichtbare Neuigkeiten je Aktualisierung. **Prüfen:** Velo in Ich-Perspektive mit Lenker und Händen, passend für den Randen. Rennen und Ranglisten nicht (Auftraggeber: keine Missionen) |
 | 3DWorldBuilding.skill, erneut geprüft | Unverändert seit 18.12.2026, ganzer Text gelesen | Bleibt: nur für Blender. Neu übernommen: bei widersprüchlichen Quellen beide Lesarten notieren, vor und nach grossen Änderungen dieselben Messwerte festhalten |
+
+## Prompt-Paket «3D Games» (@cryptowluha, geprüft 25.12.2026)
+Acht Seiten von Dritten, laut Fusszeile eigene Prompts nach Tipps von Anthropic. Im amtlichen Leitfaden zu Opus 5.6 belegt: kurzer Zusatz für bessere Optik (15–40 % mehr Ausgabe, deutlich länger). Nicht im Leitfaden gefunden: Spiele, frischer Prüfagent, Rundenzahl; der frische Prüfagent steht aber in anderen Anthropic-Texten zu Code-Prüfung.
+Schon bei uns: 01 spielbarer Kern, 02 Foto als Vorlage, 03 Bild ansehen und nachbessern, 07 Nachtarbeit. Neu übernommen: 06 fremder Blick, 04 als echter Durchgang. Nicht relevant: 08 Kurzvideos.
+
+## Baku, zweite gründliche Prüfung (25.12.2026, 21:50, beide Artikel ganz im Original gelesen, fünf Bilder angesehen, Spiel geöffnet)
+Spiel startet hier nicht (Prüfbrowser ohne 3D), Fahrgefühl und Tempo also ungeprüft.
+Bilder: Nizami-Strasse im Gegenlicht, Kreisverkehr, Flugzeug bei den Türmen, Fahrer am Steuer, Terrasse (Beschreibung).
+- **Trottinett:** im Bild belegt: Stehmodell in Orange, Erwachsener steht drauf, kein Helm, fährt in der Fussgängerzone zwischen Leuten. Unser Stehmodell passt.
+- **Was das Strassenbild trägt:** tiefe Sonne genau in Strassenrichtung, lange Schatten auf glänzendem Pflaster, dichte Leute bis in die Ferne, Fassaden mit echter Tiefe (Quader, Gesimse, Balkone, Vordächer), Belag mit Muster, Möbel und Laternen im Vordergrund, heller Dunst am Ende der Gasse.
+- **Was schwach ist:** Fenster als graue Flächen, Gesichter und Haare künstlich, verschwommene Ferne, Hausansichten abseits der Wahrzeichen geraten (steht so im Artikel).
+- **Übernehmen für uns (Reihenfolge):** 1. Vordergasse und Fronwagplatz in der Goldenen Stunde mit Sonne in Gassenrichtung prüfen, Pflaster mit Glanz, mehr Leute in der Ferne (einfache Stufe). 2. Trottinett- und Velofahrende im Verkehr. 3. Roboterfahrer über alle Kreuzungen (dort 116 von 457 gescheitert, danach 22 von 468). 4. Ortskundiger Blick des Auftraggebers als letzte Prüfung.
+- **Nicht übernehmen:** 253 MB, rund 6 GB Speicher, erzählte Geschichte, geschätzte Höhen und Fassaden (wir haben amtliche Daten).
+
+## World Kart GP (Robert Bye, geprüft 25.12.2026)
+Startseite des Artefakts gelesen (Quelltext der Seite, Beschreibung, Quellenliste). Spielcode, Bilder und Lizenztext nicht einsehbar, claude.ai ist im Prüfbrowser gesperrt, darum nicht gespielt.
+- WebGPU, verlangt Computer mit guter Grafikkarte, Tastatur oder Gamepad. Kein Handy.
+- 15 Strecken: Monaco und neun Städte sowie fünf Kartbahnen; je Stadt ein eigenes Paket, alle Streckendaten werden sofort vorgeladen, dazu Tempoanzeige und Tempobericht zum Kopieren.
+- Daten: OpenStreetMap, Overture, IGN RGE ALTI, LiDAR HD, BD ORTHO, Copernicus, PLATEAU, Laserdaten Schottland. Gleicher Weg wie bei uns (amtliche Laserdaten).
+- **Übernehmen:** Rückspiegel und Gegenlicht mit Sonnenstern prüfen; Fotomodus; Quellen kurz sichtbar mit Knopf für alles. **Nicht:** Rennen, Zeiten, Ranglisten.
+
+## GTA-artiges Spiel in Unreal 5 (Post dodo213, r/aigamedev, geprüft 25.12.2026)
+Nur der Post und ein Standbild. Zwei Suchen ohne Fund des Originals, Entwickler unbekannt.
+- Standbild «Palermo»: Kopfsteinpflaster mit Schmutzrinnen, abgeblätterter Putz, Schachtdeckel, Kleinwagen. Wirkung kommt von Alterung und Kleinteilen am Boden.
+- Karte erfunden und zusammengerückt (London, Amsterdam, Italien in 20 Sekunden), mit Schiessen und Missionen: Gegenteil unserer Regeln. Unreal läuft nicht im Browser.
+- **Übernehmen:** Schmutz und Verwitterung an Sockeln, Rinnen, Schachtdeckel in den Altstädten.

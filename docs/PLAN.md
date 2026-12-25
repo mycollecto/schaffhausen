@@ -76,3 +76,9 @@ Vieles sehr gut erkannt, auch bei Tempo 130. Auf dem Foto fällt auf:
 - **Schaffhauserland Tourismus** hat zugesagt, Bilder zusammenzustellen; Veranstaltungen kommen dort von Guidle. Antwort mit Bilderliste vom Auftraggeber am 25.12. abgeschickt (Nachbau-Vorlagen, 5 bis 8 Bilder für die Webseite, Link auf den Kalender oder Guidle-Schnittstelle). Einbindung erst nach Zusage.
 - **Bauagenten** in `/home/claude/platz`: stein (Altstadt), burgen (Munot, Laufen, Hohenklingen), schiffe (MS Rhy City bis Stein).
 - **Danach:** Klettgau-Fahrt (Neunkirch Obertor, Hallau Gemeindehaus, Bahnhof Wilchingen, Bergtrotte), Thayngen (Adler, Hirzen, Knorr, Kesslerloch), Schleitheim, siehe `docs/recherche/gemeinden.md`; Rheinau und Heiligkreuz; Türme und Aussichtspunkte.
+
+## Aus den Inputs vom 25.12. abends (Reihenfolge)
+1. Goldene Stunde in Vordergasse und Fronwagplatz: Sonne in Gassenrichtung, glänzendes Pflaster, Leute bis in die Ferne.
+2. Alterung: Schmutz an Sockeln, Rinnen, Schachtdeckel in den Altstädten.
+3. Trottinett- und Velofahrende im Verkehr.
+4. Roboterfahrer über alle Kreuzungen und Brücken mit Zählung der Hänger.
