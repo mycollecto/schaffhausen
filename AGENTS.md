@@ -13,6 +13,7 @@ Zuerst lesen: `docs/SYSTEM.md` (Aufbau, Budgets), `docs/PLAN.md` (offene Punkte)
 2. Amtliche Daten: swissSURFACE3D-Laserpunkte, swissALTI3D, SWISSIMAGE 10 cm, swissBUILDINGS3D, swissTLM3D, für die deutsche Seite LGL.
 3. Kulturgüterinventar des Bundes (KGS) mit Amtsfotos und Kurztexten, Bundesinventare (ISOS, BLN).
 4. Wikipedia-Artikel und Wikimedia Commons (Kategorie des Objekts, mehrere Blickrichtungen).
+   Dazu **immer** Pixabay, Unsplash und Pexels nach dem Ort und dem Objekt durchsuchen (Auftraggeber, 25.12.). Unsplash+ ist kostenpflichtig und zählt nicht. Urheber, Lizenz und Link in `docs/recherche/bilder.md`.
 5. Eigene Website des Objekts, dann Gemeinde, Kanton, Schaffhauserland Tourismus, Naturpark.
 6. Weitere öffentliche Quellen (Baublatt, Denkmalpflege, Vereine), widersprüchliche Angaben notieren.
 Mindestens zwei unabhängige Quellen und zwei Blickrichtungen, sonst gilt das Teil als offen. Gesperrte oder überlastete Seiten nicht umgehen, sondern später erneut versuchen.
@@ -29,3 +30,8 @@ Mindestens zwei unabhängige Quellen und zwei Blickrichtungen, sonst gilt das Te
 7. `python3 tools/bau/tunnel.py` Durchfahrt aller Tunnel (nach Änderungen an Auto, Kacheln, Brücken)
 
 Browsertests nacheinander mit `flock /tmp/browser.lock`. Nie einer Zusammenfassung glauben, nur Bild und Messung. Keine erfundenen Orte, nur freie Inhalte mit Quelle (`quellen.html`).
+
+
+**Versionsangaben (Auftraggeber, 25.12.):** Jede Veröffentlichung bekommt eine Versionsnummer (JJ.MM.laufende Nummer) und einen Eintrag zuoberst in `neu.html`, dazu die Nummer im Startbild (`index.html`). Nur beschreiben, was in dieser Version geprüft und wirklich drin ist.
+
+**Agenten ohne Leerlauf (Lehre aus Baku, 25.12.):** Höchstens zwei Bauagenten gleichzeitig, denn alle teilen sich einen Prüfplatz. Kleine Aufträge mit eigenen Dateien. Bilder sammeln und in einem Lauf machen. Nicht auf die Browsersperre warten: Lauf im Hintergrund starten, an einem anderen Teil weiterarbeiten.

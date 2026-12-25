@@ -48,3 +48,10 @@ Stand 23.12.2026. Code und Inhalte der Projekte werden nicht übernommen, nur di
 3. Kartenflug: Kamera hebt ab, Ziel antippen, dort landen
 4. Zwischenstufe für Häuser in mittlerer Entfernung, KTX2
 5. Kanton Schaffhausen nach `docs/KARTEN.md`
+
+## Eingaben vom 25.12.2026, Abend
+| Projekt | Geprüft | Für uns |
+|---|---|---|
+| Absheron 1:1 (Baku, absheron.pages.dev, Bericht tedroid.com/meqale/baki-simulyasiyasi-brauzerde) | Artikel gelesen, Spiel nicht gestartet (keine Grafikkarte) | **Übernommen:** kleine Aufträge mit eigenen Dateien; wenige Agenten gleichzeitig, weil alle auf denselben Prüfplatz warten (dort rund 1900 von 5459 Dollar durch Warten verloren); nach jedem Bau selbst hinschauen, Tests finden schwebende Häuser nicht; Neueres Foto gilt bei Widerspruch. **Prüfen:** Roboterfahrer über alle Knoten und Brücken mit Zählung der Hänger (`tools/bau/abfahren.py` ausbauen), Roboter-Fussgänger durch alle Eingänge und Treppen, Bewegungsdaten 100STYLE (CC BY 4.0) für Passanten. **Vergleich:** dort 253 MB und 1000 bis 1900 Zeichenaufrufe je Bild, bei uns 6 MB Start und unter 320 |
+| Treeline Downhill (lch-games.itch.io, französische Berge aus IGN-LiDAR) | Beschreibung gelesen | Läuft auch auf dem Handy, ein klares Erlebnis je Strecke, sichtbare Neuigkeiten je Aktualisierung. **Prüfen:** Velo in Ich-Perspektive mit Lenker und Händen, passend für den Randen. Rennen und Ranglisten nicht (Auftraggeber: keine Missionen) |
+| 3DWorldBuilding.skill, erneut geprüft | Unverändert seit 18.12.2026, ganzer Text gelesen | Bleibt: nur für Blender. Neu übernommen: bei widersprüchlichen Quellen beide Lesarten notieren, vor und nach grossen Änderungen dieselben Messwerte festhalten |
